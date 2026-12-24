@@ -25,7 +25,24 @@ Project Components
 2. SQL Business Analysis
 3. Interactive Power BI Dashboard
 4. Business Insights Report
+Power BI Dashboard
 
+The interactive Power BI dashboard provides a visual overview of supply chain performance and delivery risks.
+
+Key insights displayed:
+
+- Total Orders and Total Sales
+- Risky Orders and Delivery Risk Percentage
+- Average Shipping Days
+- Risk analysis by Shipping Mode
+- Customer Segment Analysis
+- Market-wise Sales Performance
+- Top Product Categories by Risky Orders
+- Delivery Status Distribution
+
+Dashboard Preview
+
+![Supply Chain Dashboard](dashboard.png)
 Author
 
 Manasvi Junghare
