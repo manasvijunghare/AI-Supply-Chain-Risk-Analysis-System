@@ -47,8 +47,5 @@ Author
 
 Manasvi Junghare
 
-Aspiring Data Analyst
 
-Project Status
 
-Completed – Portfolio Project
